@@ -1,0 +1,20 @@
+TABLE REGENERATED IDENTICAL
+brute n=2 Smin=1 minimisers=4 OK
+brute n=3 Smin=1 minimisers=4 OK
+brute n=4 Smin=2 minimisers=8 OK
+brute n=5 Smin=2 minimisers=4 OK
+brute n=6 Smin=7 minimisers=28 OK
+brute n=7 Smin=3 minimisers=4 OK
+brute n=8 Smin=8 minimisers=16 OK
+brute n=9 Smin=12 minimisers=24 OK
+brute n=10 Smin=13 minimisers=40 OK
+brute n=11 Smin=5 minimisers=4 OK
+brute n=12 Smin=10 minimisers=16 OK
+brute n=13 Smin=6 minimisers=4 OK
+brute n=14 Smin=19 minimisers=72 OK
+brute n=15 Smin=15 minimisers=8 OK
+brute n=16 Smin=24 minimisers=32 OK
+brute n=17 Smin=32 minimisers=44 OK
+brute n=18 Smin=25 minimisers=16 OK
+negative controls OK (all-plus not minimal; tampered value rejected)
+ALL CHECKS PASS
